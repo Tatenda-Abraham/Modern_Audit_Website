@@ -27,6 +27,20 @@ document.querySelectorAll("[data-year]").forEach((element) => {
   element.textContent = String(new Date().getFullYear());
 });
 
+const heroSlides = [...document.querySelectorAll(".hero-slide")];
+const heroSlideNumber = document.querySelector(".hero-index span:first-child");
+if (heroSlides.length > 1 && heroSlideNumber instanceof HTMLSpanElement && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  let activeSlide = heroSlides.findIndex((slide) => slide.classList.contains("is-active"));
+  if (activeSlide < 0) activeSlide = 0;
+
+  window.setInterval(() => {
+    heroSlides[activeSlide].classList.remove("is-active");
+    activeSlide = (activeSlide + 1) % heroSlides.length;
+    heroSlides[activeSlide].classList.add("is-active");
+    heroSlideNumber.textContent = String(activeSlide + 1).padStart(2, "0");
+  }, 6500);
+}
+
 const contactForm = document.querySelector("#contact-form");
 if (contactForm instanceof HTMLFormElement) {
   contactForm.addEventListener("submit", (event) => {
