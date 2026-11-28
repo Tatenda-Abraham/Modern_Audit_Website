@@ -40,8 +40,8 @@ if (contactForm instanceof HTMLFormElement) {
     );
     const notice = contactForm.querySelector(".form-note");
     if (notice) {
-      notice.textContent = "Your email app should open with your enquiry ready to send. If it doesn’t, email hello@modernaudit.co.zw.";
+      notice.textContent = "Your email app should open with your enquiry ready to send. If it doesn’t, email pastorabue9@gmail.com.";
     }
-    window.location.href = `mailto:hello@modernaudit.co.zw?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:pastorabue9@gmail.com?subject=${subject}&body=${body}`;
   });
 }

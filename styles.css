@@ -113,6 +113,9 @@ h1 em, h2 em { color: var(--gold-light); font-family: var(--serif); font-weight:
 .footer-column a:hover { color: var(--white); }
 .footer-bottom { min-height: 53px; display: flex; justify-content: space-between; align-items: center; gap: 15px; border-top: 1px solid rgba(255,255,255,.1); color: #929ba4; font-size: 9px; }
 .back-top { color: var(--gold-light); }
+.whatsapp-float { width: 56px; height: 56px; position: fixed; right: 24px; bottom: 24px; z-index: 25; display: grid; place-items: center; border-radius: 50%; color: var(--white); background: #25d366; box-shadow: 0 4px 14px rgba(0,0,0,.24); transition: background .2s, transform .2s; }
+.whatsapp-float:hover { background: #1fb858; transform: translateY(-2px); }
+.whatsapp-float svg { width: 29px; height: 29px; }
 
 .page-hero { min-height: 386px; position: relative; overflow: hidden; color: var(--white); background: var(--navy); }
 .page-hero-photo { position: absolute; inset: 0 0 0 37%; opacity: .8; background: url("https://images.unsplash.com/photo-1497366412874-3415097a27e7?auto=format&fit=crop&w=1600&q=85") center 54% / cover no-repeat; }
