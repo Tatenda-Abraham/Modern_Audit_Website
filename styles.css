@@ -49,7 +49,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .hero-slide.is-active { opacity: 1; transform: scale(1); }
 .hero-slide-audit { background-image: url("https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=2000&q=85"); background-position: center 54%; }
 .hero-slide-office { background-image: url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=2000&q=85"); }
-.hero-slide-team { background-image: url("https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=2000&q=85"); }
+.hero-slide-writing { background-image: url("https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1400&q=85"); }
 .hero-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,21,35,.76) 0%, rgba(12,25,40,.56) 42%, rgba(12,25,40,.1) 100%), linear-gradient(0deg, rgba(10,21,35,.3), transparent 42%); }
 .hero-content { position: relative; z-index: 1; padding-top: 74px; padding-bottom: 58px; }
 .eyebrow { margin: 0 0 19px; display: flex; align-items: center; gap: 11px; color: #d4d7da; font-size: 10px; font-weight: 600; letter-spacing: .16em; line-height: 1.5; }
