@@ -47,9 +47,9 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .hero-image { position: absolute; inset: 0; overflow: hidden; background: var(--navy); }
 .hero-slide { position: absolute; inset: 0; background-position: center; background-size: cover; background-repeat: no-repeat; opacity: 0; transform: scale(1.025); transition: opacity 1s ease, transform 7s ease; }
 .hero-slide.is-active { opacity: 1; transform: scale(1); }
-.hero-slide-audit { background-image: url("https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=2000&q=85"); background-position: center 54%; }
-.hero-slide-office { background-image: url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=2000&q=85"); }
-.hero-slide-writing { background-image: url("https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1400&q=85"); }
+.hero-slide-1 { background-image: url("image1.jpeg"); }
+.hero-slide-2 { background-image: url("image2.jpeg"); }
+.hero-slide-3 { background-image: url("image3.jpeg"); }
 .hero-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,21,35,.76) 0%, rgba(12,25,40,.56) 42%, rgba(12,25,40,.1) 100%), linear-gradient(0deg, rgba(10,21,35,.3), transparent 42%); }
 .hero-content { position: relative; z-index: 1; padding-top: 74px; padding-bottom: 58px; }
 .eyebrow { margin: 0 0 19px; display: flex; align-items: center; gap: 11px; color: #d4d7da; font-size: 10px; font-weight: 600; letter-spacing: .16em; line-height: 1.5; }
@@ -233,7 +233,7 @@ h1 em, h2 em { color: var(--gold-light); font-family: var(--serif); font-weight:
   .nav-cta { margin-top: 14px; align-self: flex-start; }
   .hero { min-height: 520px; }
   .hero-image { inset: 0; }
-  .hero-slide-audit { background-position: 58% center; }
+  .hero-slide-1 { background-position: left center; }
   .hero-shade { background: linear-gradient(90deg, rgba(10,21,35,.76), rgba(10,21,35,.5) 66%, rgba(10,21,35,.18)), linear-gradient(0deg, rgba(10,21,35,.42), transparent 60%); }
   .hero-content { padding-top: 57px; padding-bottom: 48px; }
   .hero h1 { max-width: 360px; font-size: clamp(34px, 8.6vw, 40px); line-height: 1.1; }
